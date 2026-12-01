@@ -207,7 +207,7 @@ The benchmark module also times Python's built-in `sorted()` (Timsort) against t
 
 ```bat
 :: 1. Navigate to the project folder
-cd "c:\Users\Anubhav\Desktop\DAA CAPSTONE\smart-courier"
+cd "c:\Users\Srishti\Desktop\DAA CAPSTONE\smart-courier"
 
 :: 2. Create a virtual environment
 python -m venv venv

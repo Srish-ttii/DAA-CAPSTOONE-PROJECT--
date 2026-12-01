@@ -137,7 +137,7 @@ smart-courier/ ├── main.py # Interactive terminal UI ├── requirement
 ### Windows Setup
 1. **Open PowerShell / Command Prompt:**
    ```powershell
-   cd "c:\Users\Anubhav\Desktop\DAA CAPSTONE\smart-courier"
+   cd "c:\Users\Srishti\Desktop\DAA CAPSTONE\smart-courier"
 
 Create and Activate Virtual Environment:
 
